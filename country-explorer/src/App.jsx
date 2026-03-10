@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import SearchBar from "./components/searchBar";
+import SearchBar from "./components/SearchBar";
 import CountryList from "./components/CountryList";
 
 function App() {
